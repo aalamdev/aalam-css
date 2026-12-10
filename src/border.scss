@@ -1,0 +1,16 @@
+@use './variables/border' as *;
+
+/*
+ *  Border radius variables
+ *  Variable code : bdr-r
+ *
+ *  Modifier 1 :
+ *      s  - small
+ *      l  - large
+ *      curve  - curve
+ *
+ */
+
+.bdr-r-s { border-radius: $bdr-r-s }
+.bdr-r-l { border-radius: $bdr-r-l }
+.bdr-r-curve { border-radius: $bdr-r-curve }
