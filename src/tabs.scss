@@ -114,6 +114,10 @@ aalam-tabs[data-fashion=overlay] > [slot=tab-title] {
     justify-content: space-between;
     padding: $pad-m 0;
 
+    &:hover {
+        background: $clr-bg-l1;
+    }
+
     &:not(.tab-inactive):not(.tab-col-hdr)::after {
         content: "";
         display:inline-block;
@@ -121,6 +125,7 @@ aalam-tabs[data-fashion=overlay] > [slot=tab-title] {
         height: calc(1em + 2px);
         clip-path: polygon( 35% 16%,68.6% 50%,36% 83%, 35% 76%, 61% 50%, 35% 23.5%);
         background-color: currentColor;
+        margin-right:10px;
     }
 }
 
